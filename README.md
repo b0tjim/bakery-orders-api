@@ -91,4 +91,4 @@ GitHub Actions runs ruff, pytest and a Docker build on every push and PR.
 Pushing a `v*` tag publishes the image to GHCR. Dependabot keeps pip, Docker
 and Actions dependencies current.
 
-See [ROADMAP.md](ROADMAP.md) for the build plan.
+See [ROADMAP.md](ROADMAP.md) for the build plan and [EXPLANATION.md](EXPLANATION.md) for a step-by-step walkthrough of the design decisions.
